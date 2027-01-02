@@ -1,6 +1,6 @@
 import os
 import dotenv
-dotenv.load_dotenv("api.env") 
+dotenv.load_dotenv("api.env") # this line loads the environment variables from the api.env file
 api_key = os.getenv("Gemini_API_KEY")
 if not api_key: 
     raise ValueError("API key not found. Please set the Gemini_API_KEY environment variable.")
